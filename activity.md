@@ -1,5 +1,8 @@
 # Activity log
 
+## 2026-12
+- 2026-12-01 — 1 activity
+
 ## 2026-11
 - 2026-11-27 — 1 activity
 - 2026-11-24 — 3 activities
